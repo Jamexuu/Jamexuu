@@ -33,14 +33,6 @@
         70% { opacity: 0.25; }
         100% { transform: translate(0px, -10px); opacity: 0; }
       }
-      @keyframes star-twinkle-1 {
-        0%, 100% { opacity: 0.7; }
-        50% { opacity: 1; filter: drop-shadow(0 0 1px #fff); }
-      }
-      @keyframes star-twinkle-2 {
-        0%, 100% { opacity: 0.6; }
-        50% { opacity: 1; filter: drop-shadow(0 0 1px #fff); }
-      }
 
       .eye-open { animation: blink-open 4s infinite; }
       .eye-shut { animation: blink-shut 4s infinite; }
@@ -51,8 +43,6 @@
       .steam-1 { animation: steam-drift-1 2.2s infinite ease-out; }
       .steam-2 { animation: steam-drift-2 2.2s infinite ease-out 0.75s; }
       .steam-3 { animation: steam-drift-3 2.2s infinite ease-out 1.5s; }
-      .betelgeuse { animation: star-twinkle-1 3s infinite ease-in-out; }
-      .rigel { animation: star-twinkle-2 2.5s infinite ease-in-out 0.8s; }
     </style>
   </defs>
 
@@ -547,86 +537,5 @@
     <rect x="60" y="33" width="2" height="4"/>
     <rect x="102" y="27" width="2" height="3"/>
     <rect x="101" y="33" width="2" height="4"/>
-  </g>
-
-
-  <!-- ========================================== -->
-  <!-- 4. MINI ORION CONSTELLATION (TOP RIGHT)    -->
-  <!-- ========================================== -->
-
-  <!-- Mini Orion Connecting Lines (Crisp Silver #71717a) -->
-  <g fill="#71717a">
-    <!-- Meissa (132, 5) to Betelgeuse (125, 9) -->
-    <rect x="129" y="7" width="2" height="1"/>
-
-    <!-- Meissa (132, 5) to Bellatrix (138, 10) -->
-    <rect x="135" y="7" width="2" height="1"/>
-
-    <!-- Shoulders Bar: Betelgeuse to Bellatrix -->
-    <rect x="131" y="9" width="3" height="1"/>
-
-    <!-- Betelgeuse (125, 9) down to Alnitak (129, 16) -->
-    <rect x="127" y="12" width="1" height="2"/>
-
-    <!-- Bellatrix (138, 10) down to Mintaka (135, 18) -->
-    <rect x="137" y="13" width="1" height="2"/>
-    <rect x="136" y="16" width="1" height="1"/>
-
-    <!-- Belt connecting line: Alnitak (129, 16) - Alnilam (132, 17) - Mintaka (135, 18) -->
-    <rect x="130" y="16" width="2" height="1"/>
-    <rect x="133" y="17" width="2" height="1"/>
-
-    <!-- Alnitak (129, 16) down to Saiph (127, 24) -->
-    <rect x="128" y="19" width="1" height="2"/>
-    <rect x="127" y="22" width="1" height="1"/>
-
-    <!-- Mintaka (135, 18) down to Rigel (139, 25) -->
-    <rect x="136" y="20" width="1" height="2"/>
-    <rect x="137" y="23" width="1" height="1"/>
-
-    <!-- Base line: Saiph (127, 24) to Rigel (139, 25) -->
-    <rect x="131" y="24" width="2" height="1"/>
-    <rect x="135" y="25" width="2" height="1"/>
-
-    <!-- Sword hanging from Alnilam -->
-    <rect x="132" y="19" width="1" height="2"/>
-  </g>
-
-  <!-- Mini Orion Stars (Bright Glowing White) -->
-  <!-- Meissa (Head) -->
-  <g fill="#d4d4d8">
-    <rect x="132" y="5" width="1" height="1"/>
-  </g>
-
-  <!-- Betelgeuse (Alpha Orionis - Top Left Shoulder, Twinkling 2x2 Star) -->
-  <g class="betelgeuse" fill="#ffffff">
-    <rect x="125" y="8" width="2" height="2"/>
-  </g>
-
-  <!-- Bellatrix (Gamma Orionis - Top Right Shoulder) -->
-  <g fill="#ffffff">
-    <rect x="138" y="9" width="2" height="2"/>
-  </g>
-
-  <!-- Orion's Belt (Alnitak, Alnilam, Mintaka - 3 Crisp White Stars) -->
-  <g fill="#ffffff">
-    <rect x="129" y="15" width="1" height="1"/>
-    <rect x="132" y="16" width="1" height="1"/>
-    <rect x="135" y="17" width="1" height="1"/>
-  </g>
-
-  <!-- Orion's Sword / M42 Nebula -->
-  <g fill="#a1a1aa">
-    <rect x="132" y="20" width="1" height="1"/>
-  </g>
-
-  <!-- Saiph (Kappa Orionis - Bottom Left Foot) -->
-  <g fill="#d4d4d8">
-    <rect x="126" y="23" width="2" height="2"/>
-  </g>
-
-  <!-- Rigel (Beta Orionis - Bottom Right Foot, Twinkling 2x2 Star) -->
-  <g class="rigel" fill="#ffffff">
-    <rect x="139" y="24" width="2" height="2"/>
   </g>
 </svg>
